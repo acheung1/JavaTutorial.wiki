@@ -1,5 +1,3 @@
-### OOP
-
 [Better explanation ](https://www.educative.io/blog/object-oriented-programming)
 
 **What is object oriented programming?**
@@ -12,7 +10,7 @@
 * Parent and child classes. A child class inherits state and behavior from its parent class.
 # Polymorphism
 A child class can have methods that override parent methods.
-* Overridding: creating a method in child class that has the same signature(method name and parameters) as with the parent class version.\n
+* Overridding: creating a method in child class that has the same signature(method name and parameters) as with the parent class version.
 * Overloading: creating a method in child class that has different signature than the parent class version.
 # Abstraction
 # Encapsulation
