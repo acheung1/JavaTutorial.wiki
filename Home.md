@@ -1,6 +1,6 @@
 * OOP
-** inheritance
-** encapsulation
+> inheritance
+encapsulation
 ** abstraction
 ** polymorphism
 * multithreading
