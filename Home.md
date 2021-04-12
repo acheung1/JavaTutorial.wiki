@@ -10,3 +10,8 @@
 * JUnit Testing
 * Exception
 * Multithreading
+* Misc
+* * Type casting
+* * Java Iterator
+* * Regex
+
