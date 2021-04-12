@@ -1,8 +1,8 @@
 * OOP
- * inheritance
-* * encapsulation
-* * abstraction
-* * polymorphism
+** inheritance
+** encapsulation
+** abstraction
+** polymorphism
 * multithreading
 * references vs pointers
 * JUnit testing
