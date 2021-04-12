@@ -1,5 +1,5 @@
 * OOP
-* * inheritance
+ * inheritance
 * * encapsulation
 * * abstraction
 * * polymorphism
