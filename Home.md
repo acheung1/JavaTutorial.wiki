@@ -3,8 +3,10 @@
 * * encapsulation
 * * abstraction
 * * polymorphism
-* multithreading
-* references vs pointers
-* JUnit testing
-* Data structure 
+* String handling
+* ArrayList/ Built in Java collection classes
+* Inner and wrapper classes
+* Generics
+* JUnit Testing
 * Exception
+* Multithreading
