@@ -5,7 +5,7 @@
 * * polymorphism
 * String handling
 * ArrayList/ Built in Java collection classes
-* Inner and wrapper classes
+* Wrapper classes
 * Exception
 * JUnit Testing
 * Multithreading
